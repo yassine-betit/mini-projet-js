@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Créer un compte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="auth-container" style="width: 450px;">
+        <h2>Créer un compte</h2>
+        <form id="registerForm">
+            <div class="form-group"><input type="text" id="regNom" placeholder="Nom"></div>
+            <div class="form-group"><input type="text" id="regPrenom" placeholder="Prénom"></div>
+            <div class="form-group"><input type="text" id="regPseudo" placeholder="Pseudo (Username)"></div>
+            <div class="form-group"><input type="email" id="regEmail" placeholder="Email"></div>
+            <div class="form-group"><input type="number" id="regAge" placeholder="Âge"></div>
+            <div class="form-group"><input type="text" id="regPays" placeholder="Pays"></div>
+            <div class="form-group">
+                <select id="regCouleur">
+                    <option value="maroon">Maroon</option>
+                    <option value="blue">Blue</option>
+                    <option value="green">Green</option>
+                    <option value="purple">Purple</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <select id="regAdmin">
+                    <option value="false">Visiteur</option>
+                    <option value="true">Admin</option>
+                </select>
+            </div>
+            <div class="form-group"><input type="password" id="regPassword" placeholder="Mot de passe"></div>
+            <div class="form-group"><input type="password" id="regConfirmPassword" placeholder="Confirmer le mot de passe"></div>
+            <button type="submit">S'INSCRIRE</button>
+        </form>
+        <ul id="regErrorList" class="error-list"></ul>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        initRegisterPage();
+    </script>
+</body>
+</html>

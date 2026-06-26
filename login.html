@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Connexion - Mini Projet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: #76b852;"> <div class="auth-container">
+        <form id="loginForm">
+            <div class="form-group">
+                <input type="text" id="username" placeholder="username">
+            </div>
+            <div class="form-group">
+                <input type="password" id="password" placeholder="password">
+            </div>
+            <div class="form-group">
+                <label><input type="checkbox" id="rememberMe"> Se Rappeler de moi</label>
+            </div>
+            <button type="submit" id="loginBtn">LOGIN</button>
+        </form>
+        
+        <ul id="errorList" class="error-list"></ul>
+        
+        <p style="text-align:center; font-size:14px;">
+            <a href="register.html" style="color: #76b852;">Create an account</a>
+        </p>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        // Initialisation spécifique à la page Login
+        initLoginPage();
+    </script>
+</body>
+</html>

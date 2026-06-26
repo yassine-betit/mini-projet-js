@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Application Principale</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="layout">
+        <header>
+            <div class="logo"><strong>MonLogo</strong></div>
+            <div>
+                <span id="userDisplay">Nom Prénom</span>
+                <button id="logoutBtn" style="width:auto; margin-left:15px; background:#333;">Se Déconnecter</button>
+            </div>
+        </header>
+
+        <nav class="horizontal-menu" id="horizontalNav"></nav>
+
+        <div class="main-container">
+            <nav class="vertical-menu" id="verticalNav"></nav>
+
+            <main class="content-section" id="contentSection">
+                </main>
+        </div>
+
+        <footer>
+            <p>ISTA Hay Salam - Filière Développement Digital</p>
+            <p>Suivez-nous : Facebook | Instagram | Twitter</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        initLayoutPage();
+    </script>
+</body>
+</html>
